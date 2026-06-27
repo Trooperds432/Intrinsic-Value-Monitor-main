@@ -1,0 +1,474 @@
+﻿Effective Date,Added_Ticker,Added_Security,Removed_Ticker,Removed_Security
+22-Dec-25,CRH,CRH,LKQ,LKQ Corporation
+22-Dec-25,CVNA,Carvana,SOLS,Solstice Advanced Materials
+22-Dec-25,FIX,Comfort Systems USA,MHK,Mohawk Industries
+11-Dec-25,ARES,Ares Management,K,Kellanova
+28-Nov-25,SNDK,Sandisk,IPG,Interpublic Group
+4-Nov-25,,,EMN,Eastman Chemical Co.
+3-Nov-25,Q,Qnity Electronics,,
+31-Oct-25,,,KMX,CarMax
+30-Oct-25,SOLS,Solstice Advanced Materials,,
+22-Sep-25,EME,Emcor,ENPH,Enphase Energy
+22-Sep-25,HOOD,Robinhood Markets,CZR,Caesars Entertainment
+22-Sep-25,APP,AppLovin,MKTX,MarketAxess
+28-Aug-25,IBKR,Interactive Brokers,WBA,Walgreens Boots Alliance
+23-Jul-25,XYZ,"Block, Inc.",HES,Hess Corporation
+18-Jul-25,TTD,Trade Desk (The),ANSS,Ansys
+9-Jul-25,DDOG,Datadog,JNPR,Juniper Networks
+19-May-25,COIN,Coinbase,DFS,Discover Financial
+24-Mar-25,DASH,DoorDash,BWA,BorgWarner
+24-Mar-25,TKO,TKO Group Holdings,TFX,Teleflex
+24-Mar-25,WSM,"Williams-Sonoma, Inc.",CE,Celanese
+24-Mar-25,EXE,Expand Energy,FMC,FMC Corporation
+23-Dec-24,APO,Apollo Global Management,QRVO,Qorvo
+23-Dec-24,WDAY,"Workday, Inc.",AMTM,Amentum
+23-Dec-24,LII,Lennox International,CTLT,Catalent
+26-Nov-24,TPL,Texas Pacific Land Corporation,MRO,Marathon Oil
+1-Oct-24,,,BBWI,"Bath & Body Works, Inc."
+30-Sep-24,AMTM,Amentum,,
+23-Sep-24,PLTR,Palantir Technologies,AAL,American Airlines Group
+23-Sep-24,DELL,Dell Technologies,ETSY,Etsy
+23-Sep-24,ERIE,Erie Indemnity,BIO,Bio-Rad Laboratories
+24-Jun-24,KKR,KKR,RHI,Robert Half
+24-Jun-24,CRWD,CrowdStrike,CMA,Comerica
+24-Jun-24,GDDY,GoDaddy,ILMN,"Illumina, Inc."
+8-May-24,VST,Vistra,PXD,Pioneer Natural Resources
+3-Apr-24,,,XRAY,Dentsply Sirona
+3-Apr-24,,,VFC,VF Corporation
+2-Apr-24,GEV,GE Vernova,,
+1-Apr-24,SOLV,Solventum,,
+18-Mar-24,SMCI,Supermicro,WHR,Whirlpool Corporation
+18-Mar-24,DECK,Deckers Brands,ZION,Zions Bancorporation
+18-Dec-23,UBER,Uber,SEE,Sealed Air
+18-Dec-23,JBL,Jabil,ALK,Alaska Air Group
+18-Dec-23,BLDR,Builders FirstSource,SEDG,SolarEdge
+18-Oct-23,HUBB,Hubbell,OGN,Organon & Co.
+18-Oct-23,LULU,Lululemon Athletica,ATVI,Activision Blizzard
+3-Oct-23,,,DXC,DXC Technology
+2-Oct-23,VLTO,Veralto,,
+18-Sep-23,BX,Blackstone,LNC,Lincoln National Corporation
+18-Sep-23,ABNB,Airbnb,NWL,Newell Brands
+25-Aug-23,KVUE,Kenvue,AAP,Advance Auto Parts
+20-Jun-23,PANW,Palo Alto Networks,DISH,Dish Network
+4-May-23,AXON,Axon Enterprise,FRC,First Republic Bank
+20-Mar-23,FICO,Fair Isaac,LUMN,Lumen Technologies
+15-Mar-23,BG,Bunge Global,SBNY,Signature Bank
+15-Mar-23,PODD,Insulet,SIVB,SVB Financial Group
+5-Jan-23,,,VNO,Vornado Realty Trust
+4-Jan-23,GEHC,GE HealthCare,,
+22-Dec-22,STLD,Steel Dynamics,ABMD,Abiomed
+19-Dec-22,FSLR,First Solar,FBHS,Fortune Brands Home & Security
+19-Dec-22,,,MBC,MasterBrand
+15-Dec-22,MBC,MasterBrand,,
+1-Nov-22,ACGL,Arch Capital Group,TWTR,Twitter
+12-Oct-22,TRGP,Targa Resources,NLSN,Nielsen Holdings
+3-Oct-22,PCG,PG&E,CTXS,Citrix Systems
+3-Oct-22,EQT,EQT Corporation,DRE,Duke Realty
+19-Sep-22,CSGP,CoStar Group,PVH,PVH
+19-Sep-22,INVH,Invitation Homes,PENN,Penn Entertainment
+21-Jun-22,,,UA,Under Armour (Class C)
+21-Jun-22,KDP,Keurig Dr Pepper,UAA,Under Armour (Class A)
+21-Jun-22,ON,ON Semiconductor,IPGP,IPG Photonics
+8-Jun-22,VICI,Vici Properties,CERN,Cerner
+11-Apr-22,WBD,Warner Bros. Discovery,DISCA,"Discovery, Inc."
+11-Apr-22,,,DISCK,"Discovery, Inc."
+4-Apr-22,CPT,Camden Property Trust,PBCT,People's United Financial
+2-Mar-22,MOH,Molina Healthcare,INFO,IHS Markit
+15-Feb-22,NDSN,Nordson Corporation,XLNX,Xilinx
+3-Feb-22,,,GPS,Gap
+2-Feb-22,CEG,Constellation Energy,,
+20-Dec-21,SBNY,Signature Bank,LEG,Leggett & Platt
+20-Dec-21,SEDG,SolarEdge,HBI,Hanesbrands
+20-Dec-21,FDS,FactSet,WU,Western Union
+14-Dec-21,EPAM,EPAM Systems,KSU,Kansas City Southern
+20-Sep-21,MTCH,Match Group,PRGO,Perrigo
+20-Sep-21,CDAY,Ceridian,UNM,Unum
+20-Sep-21,BRO,Brown & Brown,NOV,Nov
+30-Aug-21,TECH,Bio-Techne,MXIM,Maxim Integrated
+21-Jul-21,MRNA,Moderna,ALXN,Alexion Pharmaceuticals
+4-Jun-21,,,HFC,HollyFrontier
+3-Jun-21,OGN,Organon & Co.,,
+14-May-21,CRL,Charles River Laboratories,FLIR,FLIR Systems
+20-Apr-21,PTC,PTC,VAR,Varian Medical Systems
+22-Mar-21,NXPI,NXP,FLS,Flowserve
+22-Mar-21,PENN,Penn National Gaming,SLG,SL Green Realty
+22-Mar-21,GNRC,Generac Holdings,XRX,Xerox
+22-Mar-21,CZR,Caesars Entertainment,VNT,Vontier
+12-Feb-21,MPWR,Monolithic Power Systems,FTI,TechnipFMC
+21-Jan-21,TRMB,Trimble,CXO,Concho Resources
+7-Jan-21,ENPH,Enphase Energy,TIF,Tiffany & Co
+21-Dec-20,TSLA,Tesla,AIV,Apartment Investment & Management
+12-Oct-20,,,NBL,Noble Energy
+9-Oct-20,VNT,Vontier,,
+7-Oct-20,POOL,Pool Corporation,ETFC,E-Trade
+21-Sep-20,ETSY,Etsy,HRB,H&R Block
+21-Sep-20,TER,Teradyne,COTY,Coty
+21-Sep-20,CTLT,Catalent,KSS,Kohl's
+22-Jun-20,BIO,Bio-Rad Laboratories,ADS,Alliance Data Systems
+22-Jun-20,TDY,Teledyne,HOG,Harley-Davidson
+22-Jun-20,TYL,Tyler Technologies,JWN,Nordstrom
+22-May-20,WST,West Pharmaceutical Services,HP,Helmerich & Payne
+12-May-20,DPZ,Domino's Pizza,CPRI,Capri Holdings
+12-May-20,DXCM,Dexcom,AGN,Allergan
+6-Apr-20,,,M,Macy's
+6-Apr-20,,,RTN,Raytheon Company
+3-Apr-20,OTIS,Otis Worldwide,,
+3-Apr-20,CARR,Carrier,,
+1-Apr-20,HWM,Howmet Aerospace,ARNC,Arconic
+2-Mar-20,IR,Ingersoll Rand,XEC,Cimarex Energy
+28-Jan-20,PAYC,Paycom,WCG,WellCare
+23-Dec-19,LYV,Live Nation Entertainment,AMG,Affiliated Managers Group
+23-Dec-19,ZBRA,Zebra Technologies,TRIP,TripAdvisor
+23-Dec-19,STE,Steris,MAC,Macerich
+9-Dec-19,ODFL,Old Dominion Freight Line,STI,SunTrust Banks
+5-Dec-19,WRB,W. R. Berkley Corporation,VIAB,Viacom
+21-Nov-19,NOW,ServiceNow,CELG,Celgene
+3-Oct-19,LVS,Las Vegas Sands,NKTR,Nektar Therapeutics
+26-Sep-19,NVR,NVR,JEF,Jefferies Financial Group
+23-Sep-19,CDW,CDW Corporation,TSS,TSYS
+9-Aug-19,LDOS,Leidos,APC,Anadarko Petroleum
+9-Aug-19,IEX,IDEX Corporation,FL,Foot Locker
+15-Jul-19,TMUS,T-Mobile US,RHT,Red Hat
+1-Jul-19,MKTX,MarketAxess,LLL,L3 Technologies
+11-Jun-19,AMCR,Amcor,BMS,Bemis
+7-Jun-19,BMS,Bemis,MAT,Mattel
+3-Jun-19,DD,DuPont,DWDP,DuPont
+3-Jun-19,CTVA,Corteva,FLR,Fluor Corporation
+2-Apr-19,DOW,Dow,BHF,Brighthouse Financial
+19-Mar-19,FOXA,Fox Corporation,FOXA,21st Century Fox
+19-Mar-19,FOX,Fox Corporation,FOX,21st Century Fox
+27-Feb-19,WAB,Wabtec,GT,The Goodyear Tire & Rubber Company
+15-Feb-19,ATO,Atmos Energy,NFX,Newfield Exploration
+18-Jan-19,TFX,Teleflex,PCG,Pacific Gas & Electric Company
+2-Jan-19,FRC,First Republic Bank,SCG,SCANA
+24-Dec-18,CE,Celanese,ESRX,Express Scripts
+3-Dec-18,LW,Lamb Weston,COL,Rockwell Collins
+3-Dec-18,MXIM,Maxim Integrated,AET,Aetna
+3-Dec-18,FANG,Diamondback Energy,SRCL,Stericycle
+13-Nov-18,JKHY,Jack Henry & Associates,EQT,EQT Corporation
+6-Nov-18,KEYS,Keysight,CA,CA Technologies
+11-Oct-18,FTNT,Fortinet,EVHC,Envision Healthcare
+1-Oct-18,ROL,Rollins,ANDV,Andeavor
+14-Sep-18,WCG,WellCare,XL,XL Group
+28-Aug-18,ANET,Arista Networks,GGP,GGP
+2-Jul-18,CPRT,Copart,DPS,Dr Pepper Snapple Group
+20-Jun-18,FLT,FleetCor Technologies,TWX,Time Warner
+18-Jun-18,BR,Broadridge Financial Solutions,RRC,Range Resources
+18-Jun-18,HFC,HollyFrontier,AYI,Acuity Brands
+7-Jun-18,TWTR,Twitter,MON,Monsanto
+5-Jun-18,EVRG,Evergy,NAVI,Navient
+31-May-18,ABMD,Abiomed,WYN,Wyndham Worldwide
+4-Apr-18,MSCI,MSCI,CSRA,CSRA
+19-Mar-18,TTWO,Take-Two Interactive,SIG,Signet Jewelers
+19-Mar-18,SIVB,SVB Financial Group,PDCO,Patterson Companies
+19-Mar-18,NKTR,Nektar Therapeutics,CHK,Chesapeake Energy
+7-Mar-18,IPGP,IPG Photonics,SNI,Scripps Networks Interactive
+3-Jan-18,HII,Huntington Ingalls Industries,BCR,CR Bard
+13-Oct-17,NCLH,Norwegian Cruise Line Holdings,LVLT,Level 3 Communications
+18-Sep-17,CDNS,Cadence Design Systems,SPLS,Staples
+1-Sep-17,DWDP,DuPont,DOW,Dow Chemical Company
+1-Sep-17,SBAC,SBA Communications,DD,DuPont
+29-Aug-17,Q,QuintilesIMS,WFM,Whole Foods Market
+8-Aug-17,BHF,Brighthouse Financial,AN,AutoNation
+26-Jul-17,DRE,Duke Realty Corp,RIG,Transocean
+26-Jul-17,AOS,A. O. Smith,BBBY,Bed Bath & Beyond
+26-Jul-17,PKG,Packaging Corporation of America,MUR,Murphy Oil
+26-Jul-17,RMD,ResMed,MNK,Mallinckrodt
+26-Jul-17,MGM,MGM Resorts International,RAI,Reynolds American
+7-Jul-17,BKR,Baker Hughes,BHI,Baker Hughes
+19-Jun-17,HLT,Hilton,YHOO,Yahoo!
+19-Jun-17,ALGN,Align Technology,TDC,Teradata
+19-Jun-17,ANSS,Ansys,R,Ryder System
+19-Jun-17,RE,Everest Re,MJN,Mead Johnson
+2-Jun-17,INFO,IHS Markit,TGNA,Tegna
+5-Apr-17,IT,Gartner,DNB,Dun & Bradstreet
+4-Apr-17,DXC,DXC Technology,SWN,Southwestern Energy
+20-Mar-17,AMD,Advanced Micro Devices,URBN,Urban Outfitters
+20-Mar-17,RJF,Raymond James Financial,FTR,Frontier Communications
+20-Mar-17,ARE,Alexandria Real Estate Equities,FSLR,First Solar
+16-Mar-17,SNPS,Synopsys,HAR,Harman International
+13-Mar-17,DISH,Dish Network,LLTC,Linear Technology
+2-Mar-17,REG,Regency Centers,ENDP,Endo International
+1-Mar-17,CBOE,Cboe Holdings,PBI,Pitney Bowes
+28-Feb-17,INCY,Incyte,SE,Spectra Energy
+5-Jan-17,IDXX,Idexx Laboratories,STJ,St Jude Medical
+2-Dec-16,MAA,Mid-America Apartments,OI,Owens-Illinois
+2-Dec-16,EVHC,Envision Healthcare,LM,Legg Mason
+1-Nov-16,ARNC,Arconic,AA,Alcoa
+30-Sep-16,COTY,Coty,DO,Diamond Offshore Drilling
+22-Sep-16,COO,The Cooper Companies,HOT,Starwood
+8-Sep-16,CHTR,Charter Communications,EMC,EMC Corporation
+6-Sep-16,MTD,Mettler Toledo,TYC,Tyco International
+5-Jul-16,FTV,Fortive Corp,CPGX,Columbia Pipeline Group
+1-Jul-16,LNT,Alliant Energy Corp,GAS,AGL Resources
+1-Jul-16,ALB,Albemarle Corporation,TE,TECO Energy
+22-Jun-16,FBHS,Fortune Brands Home & Security,CVC,Cablevision Systems
+3-Jun-16,TDG,TransDigm Group,BXLT,Baxalta
+31-May-16,AJG,Arthur J. Gallagher & Co.,CCE,Coca-Cola Enterprises
+23-May-16,LKQ,LKQ Corporation,ARG,Airgas
+18-May-16,DLR,Digital Realty,TWC,Time Warner Cable
+13-May-16,ALK,Alaska Air Group,SNDK,SanDisk
+3-May-16,AYI,Acuity Brands,ADT,ADT
+25-Apr-16,GPN,Global Payments,GME,GameStop
+18-Apr-16,ULTA,Ulta Beauty,THC,Tenet Healthcare
+8-Apr-16,UA,Under Armour (Class C),,
+4-Apr-16,FL,Foot Locker,CAM,Cameron International
+30-Mar-16,HOLX,Hologic,POM,Pepco Holdings
+30-Mar-16,CNC,Centene Corporation,ESV,Ensco
+7-Mar-16,UDR,UDR,GMCR,Keurig Green Mountain
+4-Mar-16,AWK,American Water Works,CNX,Consol Energy
+22-Feb-16,CXO,Concho Resources,PCL,Plum Creek Timber
+1-Feb-16,CFG,Citizens,PCP,Precision Castparts Corporation
+1-Feb-16,FRT,Federal Realty Investment Trust,BRCM,Broadcom Corporation
+19-Jan-16,EXR,Extra Space Storage,ACE,Chubb
+5-Jan-16,WLTW,Willis Towers Watson,FOSL,Fossil Group
+29-Dec-15,CHD,Church & Dwight,ALTR,Altera
+15-Dec-15,,,CMCSK,Comcast K Corp
+1-Dec-15,CSRA,CSRA,CSC,Computer Sciences Corporation
+19-Nov-15,ILMN,Illumina,SIAL,Sigma-Aldrich
+18-Nov-15,SYF,Synchrony Financial,GNW,Genworth Financial
+2-Nov-15,HPE,Hewlett Packard Enterprise,HCBK,Hudson City Bancorp
+7-Oct-15,VRSK,Verisk Analytics,JOY,Joy Global
+18-Sep-15,CMCSK,Comcast Class K Special,,
+18-Sep-15,FOX,Twenty-First Century Fox Class B,,
+18-Sep-15,NWS,News Corporation Class B,,
+2-Sep-15,UAL,United Continental Holdings,HSP,Hospira
+28-Aug-15,ATVI,Activision Blizzard,PLL,Pall Corporation
+29-Jul-15,SIG,Signet Jewelers,DTV,DirecTV
+20-Jul-15,PYPL,PayPal,NE,Noble Corporation
+8-Jul-15,AAP,Advance Auto Parts,FDO,Family Dollar
+6-Jul-15,KHC,Kraft Heinz,KRFT,Kraft Foods
+2-Jul-15,CPGX,Columbia Pipeline Group,ATI,Allegheny Technologies
+1-Jul-15,JBHT,J.B. Hunt,TEG,Integrys Energy Group
+1-Jul-15,BXLT,Baxalta,QEP,QEP Resources
+11-Jun-15,QRVO,Qorvo,LO,Lorillard Tobacco Company
+7-Apr-15,O,Realty Income Corporation,WIN,Windstream Communications
+23-Mar-15,AAL,American Airlines Group,AGN,Allergan
+23-Mar-15,EQIX,Equinix,DNR,Denbury Resources
+23-Mar-15,SLG,SL Green Realty,NBR,Nabors Industries
+23-Mar-15,HBI,Hanesbrands,AVP,Avon Products
+18-Mar-15,HSIC,Henry Schein,CFN,Carefusion
+12-Mar-15,SWKS,Skyworks,PETM,PetSmart
+27-Jan-15,HCA,HCA Holdings,SWY,Safeway
+27-Jan-15,ENDP,Endo International,COV,Covidien
+5-Dec-14,RCL,Royal Caribbean Cruises,BMS,Bemis Company
+5-Nov-14,LVLT,Level 3 Communications,JBL,Jabil Circuit
+20-Sep-14,URI,United Rentals,BTU,Peabody Energy
+20-Sep-14,UHS,Universal Health Services,GHC,Graham Holdings
+18-Aug-14,MNK,Mallinckrodt,RDC,Rowan Companies
+6-Aug-14,DISCK,Discovery Communications,,
+2-Jul-14,MLM,Martin Marietta,X,United States Steel
+1-Jul-14,AMG,Affiliated Managers Group,FRX,Forest Laboratories
+20-Jun-14,XEC,Cimarex Energy,IGT,International Game Technology
+8-May-14,AVGO,Avago Technologies,LSI,LSI Corporation
+1-May-14,UA,Under Armour,BEAM,Suntory Global Spirits
+1-May-14,NAVI,Navient,SLM,SLM Corporation
+3-Apr-14,GOOGL,Google,,
+2-Apr-14,ESS,Essex Property Trust,CLF,Cliffs Natural Resources
+21-Mar-14,GMCR,Keurig Green Mountain,WPX,WPX Energy
+24-Jan-14,TSCO,Tractor Supply,LIFE,Life Technologies
+23-Dec-13,ADS,Alliance Data Systems,ANF,Abercrombie & Fitch
+23-Dec-13,MHK,Mohawk Industries,JDSU,JDS Uniphase
+23-Dec-13,FB,Facebook,TER,Teradyne
+10-Dec-13,GGP,General Growth Properties,MOLX,Molex
+2-Dec-13,ALLE,Allegion,JCP,JCPenney
+13-Nov-13,KORS,Michael Kors,NYX,NYSE Euronext
+29-Oct-13,RIG,Transocean,DELL,Dell
+20-Sep-13,VRTX,Vertex Pharmaceuticals,AMD,Advanced Micro Devices
+20-Sep-13,AME,Ametek,SAI,SAIC
+10-Sep-13,DAL,Delta Air Lines,BMC,BMC Software
+8-Jul-13,NLSN,Nielsen Holdings,S,Sprint Nextel
+1-Jul-13,NWSA,21st Century Fox,APOL,Apollo Education Group
+21-Jun-13,ZTS,Zoetis,FHN,First Horizon
+6-Jun-13,GM,General Motors,HNZ,Heinz
+23-May-13,KSU,Kansas City Southern,DF,Dean Foods
+8-May-13,MAC,Macerich,CVH,Coventry Health Care
+30-Apr-13,REGN,Regeneron Pharmaceuticals,PCS,MetroPCS
+15-Feb-13,PVH,PVH,BIG,Big Lots
+2-Jan-13,ABBV,AbbVie,FII,Federated Investors
+21-Dec-12,DLPH,Delphi Automotive,TIE,Titanium Metals
+11-Dec-12,GRMN,Garmin,RRD,RR Donnelley
+3-Dec-12,DG,Dollar General,CBE,Cooper Industries
+10-Oct-12,PETM,PetSmart,SUN,Sunoco
+2-Oct-12,KRFT,Kraft Foods,ANR,Alpha Natural Resources
+2-Oct-12,MDLZ,Mondelez,KFT,Kraft Foods
+1-Oct-12,ADT,ADT,LXK,Lexmark
+1-Oct-12,PNR,Pentair,DV,DeVry
+5-Sep-12,LYB,LyondellBasell,SHLD,Sears Holdings
+31-Jul-12,ESV,Ensco,GR,Goodrich Corporation
+2-Jul-12,STX,Seagate Technology,PGN,Progress Energy
+29-Jun-12,MNST,Monster Beverage,SLE,Sara Lee Corporation
+5-Jun-12,LRCX,Lam Research,NVLS,Novellus Systems
+21-May-12,ALXN,Alexion Pharmaceuticals,MMI,Motorola Mobility
+17-May-12,KMI,Kinder Morgan,EP,El Paso Corporation
+23-Apr-12,PSX,Phillips 66,SVU,Supervalu
+3-Apr-12,FOSL,Fossil,MHS,Medco Health Solutions
+13-Mar-12,CCI,Crown Castle,CEG,Constellation Energy Group
+31-Dec-11,WPX,WPX Energy,CPWR,Compuware
+20-Dec-11,TRIP,TripAdvisor,TLAB,Tellabs
+16-Dec-11,BWA,BorgWarner,AKS,AK Steel
+16-Dec-11,PRGO,Perrigo,MWW,Monster Worldwide
+16-Dec-11,DLTR,Dollar Tree,WFR,MEMC Electronic Materials
+12-Dec-11,GAS,AGL Resources.,GAS,Nicor Gas
+18-Nov-11,CBE,Cooper Industries,JNS,Janus Capital Group
+,,,,
+31-Oct-11,XYL,Xylem,ITT,ITT
+14-Oct-11,TEL,TE Connectivity,CEPH,Cephalon
+23-Sep-11,MOS,The Mosaic Company,NSM,National Semiconductor
+5-Jul-11,ACN,Accenture,MI,Marshall & Ilsley
+30-Jun-11,MPC,Marathon Oil,RSH,RadioShack
+1-Jun-11,ANR,Alpha Natural Resources,MEE,Massey Energy
+27-Apr-11,CMG,Chipotle Mexican Grill,NOVL,Novell
+1-Apr-11,BLK,BlackRock,GENZ,Genzyme
+31-Mar-11,EW,Edwards Lifesciences,Q,Qwest Communications
+28-Feb-11,COV,Covidien,MFE,McAfee
+25-Feb-11,JOYG,Joy Global,AYE,Allegheny Energy
+3-Jan-11,MMI,Motorola Mobility,MDP,Meredith Corp
+17-Dec-10,CVC,Cablevision,KG,King Pharmaceuticals
+17-Dec-10,FFIV,F5 Networks,EK,Eastman Kodak
+17-Dec-10,NFLX,Netflix,ODP,Office Depot
+17-Dec-10,NFX,Newfield Exploration,NYT,The New York Times Company
+17-Nov-10,IR,Ingersoll-Rand,PTV,Pactiv
+26-Aug-10,TYC,Tyco International,SII,Smith International
+14-Jul-10,CB,Chubb,MIL,Millipore
+30-Jun-10,QEP,QEP Resources,STR,Questar
+28-Jun-10,KMX,CarMax,XTO,XTO Energy
+29-Apr-10,CERN,Cerner,BJS,BJ Services
+26-Feb-10,HP,Helmerich & Payne,RX,IMS Health
+18-Dec-09,V,Visa,CIEN,Ciena
+18-Dec-09,MJN,Mead Johnson Nutrition,DYN,Dynegy
+18-Dec-09,CLF,Cliffs Natural Resources,KBH,KB Home
+18-Dec-09,SAI,SAIC,CVG,Convergys
+18-Dec-09,ROST,Ross Stores,MBI,MBIA
+3-Nov-09,PCLN,Priceline.com,SGP,Schering-Plough
+28-Sep-09,ARG,Airgas,CBE,Cooper Industries
+19-Aug-09,FMC,FMC Corporation,CTX,Centex Corp.
+29-Jun-09,PCS,MetroPCS,,
+25-Jun-09,,,TEL,TE Connectivity
+5-Jun-09,FTI,FMC Technologies,COV,Covidien
+3-Mar-09,HRL,Hormel Foods,ACAS,American Capital
+3-Mar-09,VTR,Ventas,JNY,Jones Apparel Group
+31-Dec-08,OI,Owens-Illinois,WB,Wachovia Bank
+16-Sep-08,HRS,Harris Corporation,LEH,Lehman Brothers
+12-Sep-08,CRM,Salesforce,FRE,Freddie Mac
+12-Sep-08,FAST,Fastenal,FNM,Fannie Mae
+1-Jul-08,AKS,AK Steel,CFC,Countrywide Financial Corp
+23-Jun-08,COG,Cabot Oil & Gas,BC,Brunswick
+23-Jun-08,MEE,Massey Energy,OMX,OfficeMax
+10-Jun-08,LO,Lorillard Tobacco Company,ABK,Ambac Financial
+20-Dec-07,RRC,Range Resources,TRB,Tribune Media
+13-Dec-07,GME,GameStop,DJ,Dow Jones
+26-Oct-07,JEC,Jacobs Engineering Group,AV,Avaya
+2-Oct-07,EXPE,Expedia,SLR,Solectron
+1-Oct-07,TDC,Teradata,NCR,NCR Corporation
+27-Sep-07,TSO,Tesoro Corporation,MXIM,Maxim Integrated Products
+26-Sep-07,ICE,Intercontinental Exchange,FDC,First Data
+24-Aug-07,LUK,Leucadia National,KSE,KeySpan
+2-Jul-07,DFS,Discover Financial,ADCT,ADC Telecommunications
+30-Mar-07,KFT,Kraft Foods,TSG,Sabre Corporation
+10-Jan-07,AVB,AvalonBay Communities,SBL,Symbol Technologies
+2-Jun-06,JNPR,Juniper Networks,ABS,Albertsons
+18-Nov-05,AMZN,Amazon,T,AT&T Corporation
+1-Jul-05,STZ,Constellation Brands,GLK,Great Lakes Chemical
+25-Sep-03,ESRX,Express Scripts,QTRN,Quintiles Transnational
+5-Dec-00,INTU,Intuit,BS,Bethlehem Steel
+5-Dec-00,SBL,Symbol Technologies,OI,Owens-Illinois
+5-Dec-00,AYE,Allegheny Energy,GRA,WR Grace
+5-Dec-00,ABK,Ambac Financial,CCK,Crown Holdings
+27-Jul-00,JDSU,JDS Uniphase,RAD,Rite Aid
+12-Jun-00,CVG,Convergys,TMC,Times Mirror
+7-Jun-00,SBUX,Starbucks,SMS,Shared Medical Systems
+8-Dec-99,YHOO,Yahoo!,LDW,Laidlaw
+9-Jun-99,WLP,Wellpoint,HPH,Harnischfeger Industries
+12-Apr-99,ACT,Actavis,,
+11-Dec-98,FSR,Firstar,AN,Amoco
+11-Dec-98,CCL,Carnival Corp.,GRN,General Re
+11-Dec-98,CPWR,Compuware,SUN,SunAmerica
+17-Jun-97,CCR,Countrywide Credit Industries,USL,USLife
+30-Sep-94,NCC,National City,MCK,McKesson
+1-Jul-76,BUD,Anheuser Busch,HNG,Houston Natural Gas
+1-Jul-76,DIS,The Walt Disney Company,AYE,Allegheny Energy
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,

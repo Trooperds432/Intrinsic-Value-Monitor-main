@@ -1,0 +1,5 @@
+{
+    "ALPHAVANTAGE_KEY": BFH80E7Z9UZQY1PC
+}
+
+// -> Copy this to `config.json` and update the key before running the notebooks.

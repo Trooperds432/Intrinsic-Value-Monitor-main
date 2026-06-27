@@ -1,0 +1,19 @@
+[W 2026-06-04 20:12:13.432 ServerApp] ServerApp.token config is deprecated in 2.0. Use IdentityProvider.token.
+[I 2026-06-04 20:12:14.811 ServerApp] jupyter_lsp | extension was successfully linked.
+[I 2026-06-04 20:12:14.824 ServerApp] jupyter_server_terminals | extension was successfully linked.
+[I 2026-06-04 20:12:14.841 ServerApp] jupyterlab | extension was successfully linked.
+[I 2026-06-04 20:12:14.857 ServerApp] notebook | extension was successfully linked.
+[I 2026-06-04 20:12:15.793 ServerApp] notebook_shim | extension was successfully linked.
+[I 2026-06-04 20:12:16.102 ServerApp] notebook_shim | extension was successfully loaded.
+[I 2026-06-04 20:12:16.108 ServerApp] jupyter_lsp | extension was successfully loaded.
+[I 2026-06-04 20:12:16.110 ServerApp] jupyter_server_terminals | extension was successfully loaded.
+[I 2026-06-04 20:12:16.132 LabApp] JupyterLab extension loaded from C:\Users\jonat\OneDrive\Documents\Intrinsic-Value-Monitor-main\venv\Lib\site-packages\jupyterlab
+[I 2026-06-04 20:12:16.133 LabApp] JupyterLab application directory is C:\Users\jonat\OneDrive\Documents\Intrinsic-Value-Monitor-main\venv\share\jupyter\lab
+[I 2026-06-04 20:12:16.136 LabApp] Extension Manager is 'pypi'.
+[I 2026-06-04 20:12:17.442 ServerApp] jupyterlab | extension was successfully loaded.
+[I 2026-06-04 20:12:17.460 ServerApp] notebook | extension was successfully loaded.
+[I 2026-06-04 20:12:17.463 ServerApp] Serving notebooks from local directory: C:\Users\jonat\OneDrive\Documents\Intrinsic-Value-Monitor-main
+[I 2026-06-04 20:12:17.463 ServerApp] Jupyter Server 2.17.0 is running at:
+[I 2026-06-04 20:12:17.464 ServerApp] http://127.0.0.1:8888/lab?token=...
+[I 2026-06-04 20:12:17.464 ServerApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[I 2026-06-04 20:12:18.599 ServerApp] Skipped non-installed server(s): basedpyright, bash-language-server, dockerfile-language-server-nodejs, javascript-typescript-langserver, jedi-language-server, julia-language-server, pyrefly, pyright, python-language-server, python-lsp-server, r-languageserver, sql-language-server, texlab, typescript-language-server, unified-language-server, vscode-css-languageserver-bin, vscode-html-languageserver-bin, vscode-json-languageserver-bin, yaml-language-server
