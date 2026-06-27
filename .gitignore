@@ -1,0 +1,8 @@
+config.json
+venv/
+__pycache__/
+*.py[cod]
+app_runtime/
+app/frontend/node_modules/
+app/frontend/dist/
+app/frontend/.vite/
